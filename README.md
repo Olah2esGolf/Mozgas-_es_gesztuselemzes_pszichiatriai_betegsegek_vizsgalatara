@@ -1,4 +1,4 @@
-# mozgás
+# Leírás
 
 Mozgáselemzés 3D pózbecslésből. A csomag a SAM 3D Body pózbecslő felvételenkénti kimenetét (`.npz`, 70 kulcspont
 képkockánként) dolgozza fel:
