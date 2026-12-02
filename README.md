@@ -39,8 +39,7 @@ python scripts/run_all.py         # leltár, tisztítás, QC, becslő-ellenőrz�
 ```
 
 Az egyes lépések külön is futtathatók (`scripts/clean_all.py`, `qc_metrics.py`, `bias_check.py`,
-`compute_features.py`, `csoport_osszevetes.py`, `gepi_tanulas.py`, `neuralis_halo.py` stb.); a kapcsolókat a
-`--help` írja ki.
+`compute_features.py`, `csoport_osszevetes.py`, `gepi_tanulas.py`, `neuralis_halo.py` stb.).
 
 ## Tesztek
 
