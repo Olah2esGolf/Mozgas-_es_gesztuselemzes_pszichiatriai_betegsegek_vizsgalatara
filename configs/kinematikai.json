@@ -1,0 +1,12 @@
+{
+  "_ag": "kinematikai – sebesség-, gyorsulás- és jerk-alapú jellemzők",
+  "_leiras": "Ugyanaz a maszk, mint a finom ágban (a két ág frame_ok-ja azonos). Simítás: 4. rendű Butterworth 6 Hz, filtfilt (fáziskésés nélkül). Fix csonthossz. 4 Hz fölött a mozgás (és a remegés) elvész.",
+  "HAMPEL_WIN": 11,
+  "HAMPEL_K": 6.0,
+  "HAMPEL_MIN": 0.06,
+  "LEN_TOL": 0.15,
+  "MAX_GAP": 10,
+  "SMOOTH_METHOD": "butter",
+  "CUTOFF_HZ": 6.0,
+  "FIX_BONE_LENGTHS": true
+}

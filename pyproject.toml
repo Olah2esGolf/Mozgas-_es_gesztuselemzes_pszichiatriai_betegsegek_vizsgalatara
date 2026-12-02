@@ -1,0 +1,12 @@
+[project]
+name = "mozgas"
+version = "0.1.0"
+description = "Mozgáselemzés SAM 3D Body kulcspontokból (pszichiátriai betegek és kontrollok)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["mozgas"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

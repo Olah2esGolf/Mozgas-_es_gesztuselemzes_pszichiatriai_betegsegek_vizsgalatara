@@ -1,0 +1,10 @@
+numpy>=2.0          # np.trapezoid
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+psutil>=5.9         # futásidő- és memóriamérés
+pillow>=10.0        # GIF mentés
+pytest>=8.0
+# opcionális, csak a neurális hálókhoz (mozgas/nn*.py); GPU-hoz a CUDA-s build:
+# torch>=2.2

@@ -1,0 +1,8 @@
+{
+  "_cel": "A scripts/run_all.py elvárt technikai értékei. Ha egy felvétel ezektől eltér, a futás leáll (anomália).",
+  "KEPMERETEK": ["1280x720", "1920x1080"],
+  "FPS": 29.86,
+  "FPS_TURES": 0.5,
+  "SZEMELYEK": 1,
+  "MIN_HOSSZ_S": 2.0
+}

@@ -1,0 +1,11 @@
+{
+  "_ag": "finom – mikromozgás- és remegés-elemzés",
+  "_leiras": "Hampel-ablak 11 képkocka, küszöb k = 6 (legalább 6 cm); nincs simítás, a 4–12 Hz-es sáv megmarad; nincs fix csonthossz.",
+  "HAMPEL_WIN": 11,
+  "HAMPEL_K": 6.0,
+  "HAMPEL_MIN": 0.06,
+  "LEN_TOL": 0.15,
+  "MAX_GAP": 10,
+  "SMOOTH_METHOD": "none",
+  "FIX_BONE_LENGTHS": false
+}

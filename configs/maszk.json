@@ -1,0 +1,8 @@
+{
+  "_szerep": "a finom és a kinematikai ág közös megbízhatósági maszkja; a scripts/compare_cleaning.py simitas fázisának alapja",
+  "HAMPEL_WIN": 11,
+  "HAMPEL_K": 6.0,
+  "HAMPEL_MIN": 0.06,
+  "LEN_TOL": 0.15,
+  "MAX_GAP": 10
+}
